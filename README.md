@@ -48,8 +48,8 @@ flowchart LR
 - Model backend on Intel Xeon + Intel accelerator nodes via OpenShift AI (or external ${inference_endpoint})
 
 ### Minimum software requirements
-- Red Hat OpenShift 4.14+ (tested 4.17+)
-- Red Hat OpenShift AI 2.23+ or reachable OpenAI-compatible endpoint on Intel accelerator nodes
+- Red Hat OpenShift 4.14+ (tested 4.21+)
+- Red Hat OpenShift AI 3.5+ or reachable OpenAI-compatible endpoint on Intel accelerator nodes
 - oc CLI 4.14+, helm 3.12+, Python 3.11+
 
 ### Required user permissions
@@ -81,7 +81,7 @@ curl -sf "${LAB_URL}/gate/audit?caller=alice" | jq .
 3. Secrets → backend credential mounted (value masked)
 4. Observe → Metrics — stage counters increment via Gradio UI
 
-Screenshots: docs/images/console-*.png (placeholders until live capture on execution cluster, OpenShift 4.17 + OpenShift AI).
+Screenshots: docs/images/console-*.png (placeholders until live capture on execution cluster, OpenShift 4.21 + OpenShift AI).
 
 ### Delete
 ```bash
