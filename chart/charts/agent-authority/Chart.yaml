@@ -1,0 +1,3 @@
+apiVersion: v2
+name: agent-authority
+version: 0.1.0

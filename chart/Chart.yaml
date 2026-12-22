@@ -1,0 +1,24 @@
+apiVersion: v2
+name: trusted-agency-lab
+description: Trusted Agency Lab — Compose agent-passport agent-authority key-broker credential-lease into a governed trusted-agency pipeline on OpenShift.
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
+maintainers:
+  - name: praxis-lab factory
+    url: https://github.com/jkershawrh/praxis-lab
+keywords: [trusted-agency, openshift-ai, quickstart]
+dependencies:
+  - name: agent-passport
+    version: 0.1.0
+    repository: file://../agent-passport-quickstart/chart
+  - name: agent-authority
+    version: 0.1.0
+    repository: file://../agent-authority-quickstart/chart
+  - name: key-broker
+    version: 0.1.0
+    repository: file://../key-broker-quickstart/chart
+  - name: credential-lease
+    version: 0.1.0
+    repository: file://../credential-lease-quickstart/chart
+
