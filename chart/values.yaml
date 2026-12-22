@@ -1,7 +1,11 @@
 replicaCount: 1
-# Templated endpoints — no hard-coded hosts
+# OpenShift AI LLMInferenceService Route, e.g. https://<model>-predictor-<ns>.apps.<domain>/v1
+# No hard-coded hosts; supply at install time
 inference_endpoint: ""
 retrieval_endpoint: ""
+# TrustyAI integration — enable when OpenShift AI TrustyAI service is deployed in the namespace
+trustyai:
+  enabled: false
 inference_api_key:
   secretName: ""
   key: api-key
