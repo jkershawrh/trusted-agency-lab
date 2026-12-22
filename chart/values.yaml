@@ -4,9 +4,6 @@ replicaCount: 1
 inference_endpoint: ""
 retrieval_endpoint: ""
 # TrustyAI integration — enable when OpenShift AI TrustyAI service is deployed in the namespace
-trustyai:
-  enabled: false
-inference_api_key:
   secretName: ""
   key: api-key
 agent-passport:
